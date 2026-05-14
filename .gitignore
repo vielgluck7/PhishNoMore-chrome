@@ -1,0 +1,8 @@
+# API keys — never commit the real config
+config.js
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
